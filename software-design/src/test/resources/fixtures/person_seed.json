@@ -1,0 +1,16 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "password": "Password123!@#",
+    "age": 30,
+    "role": "USER"
+  },
+  {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "password": "Password123!@#",
+    "age": 25,
+    "role": "USER"
+  }
+]
