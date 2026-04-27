@@ -1,0 +1,15 @@
+<div class="editor-container">
+  <select [(ngModel)]="language">
+    <option *ngFor="let lang of languages" [value]="lang">{{ lang }}</option>
+  </select>
+
+  <textarea [(ngModel)]="code" rows="15" cols="60"></textarea>
+
+  <textarea [(ngModel)]="stdin" rows="3" placeholder="stdin (optional)"></textarea>
+
+  <button (click)="runCode()" [disabled]="isLoading">
+    {{ isLoading ? 'Running...' : 'Run' }}
+  </button>
+
+  <pre>{{ output }}</pre>
+</div>

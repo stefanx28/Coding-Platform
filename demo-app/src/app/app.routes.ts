@@ -51,6 +51,13 @@ export const routes: Routes = [
             (m) => m.CustomerHomeComponent
           ),
       },
+       {
+        path: 'editor',
+        loadComponent: () =>
+          import('./components/code-editor/code-editor.component').then(
+            (m) => m.CodeEditorComponent
+          ),
+      },
     ]
   },
   {
